@@ -14,7 +14,9 @@
 
 掌返し、指節ごとの曲げ伸ばしと描画順を確認した開発データです。Windows Steam版 VTube Studioでの検証は元の修正コミット `f5dbe08c` の記録を掲載しています。[検証記録](development/3d-bone-v2/finger-depth-review.md) · [SDK 5.0ランタイム](development/3d-bone-v2/runtime/sumire-3d-bone-v2.model3.json)
 
-[編集用CMO3](development/3d-bone-v2/source/sumire-3d-bone-v2.cmo3) · [分割PSD](development/3d-bone-v2/source/sumire-3d-bone-v2.psd) · [編集原本の出典と利用条件](development/3d-bone-v2/source/README.md)
+[編集用CMO3](development/3d-bone-v2/source/sumire-3d-bone-v2.cmo3) · [分割PSD](development/3d-bone-v2/source/sumire-3d-bone-v2.psd) · [編集原本の出典と利用条件](development/3d-bone-v2/source/README.md) · [VTube Studio用ZIP（SDK 5.0）](development/3d-bone-v2/sumire-3d-bone-v2-vtube-studio-sdk50.zip)
+
+ZIPのSHA-256は `4de09abc15b46529e743bb033ccda0537da4116c71eecd7180e42d35822a5fd7` です。
 
 ## 出典と利用条件
 
