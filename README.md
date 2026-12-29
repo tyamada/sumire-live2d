@@ -12,7 +12,9 @@
 
 ## 3Dボーン版 v2
 
-掌返し、指節ごとの曲げ伸ばしと描画順を確認した開発データです。Windows Steam版 VTube Studioでの検証は元の修正コミット \`f5dbe08c\` の記録を掲載しています。[検証記録](development/3d-bone-v2/finger-depth-review.md) · [SDK 5.0ランタイム](development/3d-bone-v2/runtime/sumire-3d-bone-v2.model3.json)
+掌返し、指節ごとの曲げ伸ばしと描画順を確認した開発データです。Windows Steam版 VTube Studioでの検証は元の修正コミット `f5dbe08c` の記録を掲載しています。[検証記録](development/3d-bone-v2/finger-depth-review.md) · [SDK 5.0ランタイム](development/3d-bone-v2/runtime/sumire-3d-bone-v2.model3.json)
+
+[編集用CMO3](development/3d-bone-v2/source/sumire-3d-bone-v2.cmo3) · [分割PSD](development/3d-bone-v2/source/sumire-3d-bone-v2.psd) · [編集原本の出典と利用条件](development/3d-bone-v2/source/README.md)
 
 ## 出典と利用条件
 
