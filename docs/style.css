@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #292536; background: #fffafb; font: 1rem/1.75 system-ui, sans-serif; }
+main { max-width: 58rem; margin: auto; padding: 2rem clamp(1rem, 4vw, 2rem); }
+header, section { margin-bottom: 2.5rem; }
+h1, h2 { line-height: 1.3; }
+a { color: #673967; text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid #673967; outline-offset: .2em; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #211d28; }
+footer { border-top: 1px solid #d9cbd8; padding-top: 1rem; }
