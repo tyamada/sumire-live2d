@@ -18,6 +18,12 @@
 
 ZIPのSHA-256は `4de09abc15b46529e743bb033ccda0537da4116c71eecd7180e42d35822a5fd7` です。
 
+## 素体原画 第2稿　待機・手振り・掌返し
+
+[原画と比較資料をダウンロード（ZIP、約37 MB）](development/base-barefoot/registered-v2/sumire-base-p01-p14-v2.zip)
+
+待機1姿勢、手振り7姿勢、掌返し6姿勢を各8方向から描いた開発用の原画112図です。方向ごとに待機時の足元を固定しました。展開後に `compare.html` を開くと、左右キーで姿勢、上下キーで方向を切り替えて修正前後を比較できます。復帰は待機原画の再掲です。補間と実機再生は未検証です。
+
 ## 制服原画 v1　おじぎ 第1稿
 
 [原画・比較資料一式をダウンロード（ZIP、68.6 MB）](development/uniform-v1/bow-v1/sumire-uniform-bow-240.zip)
